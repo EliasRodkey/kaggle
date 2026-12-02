@@ -59,3 +59,4 @@ Repository that holds kaggle machine learning training materials and documents
 
 7. **Advanced SQL**
     - JOINs & UNIONs: join types are INNER, LEFT, RIGHT, FULL OUTER, and UNION types are ALL (allow duplicates) or DISTINCT (remove duplicates)
+    - Analytic Functions: ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD, FIRST_VALUE, LAST_VALUE, NTH_VALUE, and more.
